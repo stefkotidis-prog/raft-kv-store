@@ -5,6 +5,9 @@
 *.log
 .gitkeep
 
+# lst files
+*.lst
+
 # BlueJ files
 *.ctxt
 
