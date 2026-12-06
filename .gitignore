@@ -5,6 +5,12 @@
 *.log
 .gitkeep
 
+# txt files
+*.txt 
+
+# xml files
+*.xml
+
 # lst files
 *.lst
 
