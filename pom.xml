@@ -59,6 +59,20 @@
                 <version>3.6.1</version>
             </plugin>
 
+             
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.8.0</version>
+
+                <configuration>
+                    <mainClass>
+                         io.github.stefanoskotidis.raftkvstore.Main
+                    </mainClass>
+                </configuration>
+            </plugin>
+
+
         </plugins>
     </build>
 
